@@ -9,5 +9,5 @@
 - 물, 우유 베이스 음료만 구현 해보기
 
 # 할 일
--[ ] Rust wgpu Graphics Programming Tutorial 영상 정독
--[ ] LiquidFun을 테스트하기 위한 환경 구축(wgpu)
+- [ ] Rust wgpu Graphics Programming Tutorial 영상 정독
+- [ ] LiquidFun을 테스트하기 위한 환경 구축(wgpu)
