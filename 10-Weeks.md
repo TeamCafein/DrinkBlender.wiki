@@ -26,6 +26,14 @@ void LateUpdate()
 
 ## 입력 처리
 
+<img width="670" alt="image" src="https://user-images.githubusercontent.com/12953393/200178666-3d2d6c01-d57e-46df-9d71-0847538a783b.png">
+
+[Video](https://youtu.be/jfraAwQpbzI)
+
+마우스 좌클릭 시 커피가 나오고, 마우스 우클릭 시 우유가 나옴.
+
+마우스 위치에서 나오도록 해야하지만 그럴 경우 렌더링이 되지 않는 문제가 있어 주석 처리 함.
+
 ```cs
 public class Controller : MonoBehaviour
 {
@@ -61,3 +69,8 @@ public class Controller : MonoBehaviour
     }
 }
 ```
+
+## 다음 목표
+
+ - [ ] 렌더링 문제 해결
+ - [ ] 드래그 가능한 우유곽, 커피 추출기 제작
