@@ -5,11 +5,6 @@
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/12953393/205498155-d9a0a06d-e12b-47e1-8969-4ef973f74284.png">
 
 ```c#
-[RequireComponent(typeof(ObiSolver))]
-public class CupDetector : MonoBehaviour
-{
-    private ObiSolver solver;
-
     private void Awake()
     {
         solver = GetComponent<ObiSolver>();
@@ -49,5 +44,4 @@ public class CupDetector : MonoBehaviour
         counter += particles.Count;
         particles = currentParticles;
     }
-}
 ```
